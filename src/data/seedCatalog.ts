@@ -1,5 +1,15 @@
 import type { PackageTier, Product, ReviewRecord } from '../types/safa';
 
+/** Single source of truth for SAFA's WhatsApp contact details. */
+export const SAFA_WHATSAPP = {
+  /** International format shown to customers. */
+  display: '+92 304 5820537',
+  /** Local Pakistani format. */
+  local: '0304 5820537',
+  /** Digits only, as used in wa.me links. */
+  waNumber: '923045820537',
+} as const;
+
 export const SAFA_ASSETS = {
   logo: '/assets/aistudio/WhatsApp_Image_2026-11-23_at_00.39.44_6369e6a2.jpeg',
   heroCampaign: '/assets/aistudio/Safa_20278988.jpeg',
