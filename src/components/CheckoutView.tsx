@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { ArrowLeft, CheckCircle2, CreditCard, Landmark, Truck } from 'lucide-react';
-import { PAKISTAN_CITIES } from '../data/seedCatalog';
+import { PAKISTAN_CITIES, SAFA_WHATSAPP } from '../data/seedCatalog';
 import type {
   CartItem,
   CheckoutFormData,
@@ -174,7 +174,7 @@ export function CheckoutView({
                 Please transfer{' '}
                 <strong className="tabular-nums">{formatPKR(confirmedOrder.total)}</strong> using
                 your reference <strong>{confirmedOrder.reference}</strong> and share the transfer
-                receipt via WhatsApp (+92 300 1234567) for immediate dispatch.
+                receipt via WhatsApp ({SAFA_WHATSAPP.display} / {SAFA_WHATSAPP.local}) for immediate dispatch.
               </p>
             </div>
           )}

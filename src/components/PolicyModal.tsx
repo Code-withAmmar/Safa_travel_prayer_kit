@@ -1,4 +1,5 @@
 import { X } from 'lucide-react';
+import { SAFA_WHATSAPP } from '../data/seedCatalog';
 import type { PolicyKey } from './Footer';
 
 interface PolicyModalProps {
@@ -57,7 +58,7 @@ const POLICY_CONTENT: Record<
       },
       {
         heading: 'How to Request Support',
-        body: 'Message our WhatsApp care team at +92 300 1234567 or email care@safaprayerkits.pk with your SAFA order reference number.',
+        body: `Message our WhatsApp care team at ${SAFA_WHATSAPP.display} (${SAFA_WHATSAPP.local}) or email care@safaprayerkits.pk with your SAFA order reference number.`,
       },
     ],
   },

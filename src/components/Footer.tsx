@@ -1,5 +1,5 @@
 import { Mail, MessageCircle, ShieldCheck } from 'lucide-react';
-import { SAFA_ASSETS } from '../data/seedCatalog';
+import { SAFA_ASSETS, SAFA_WHATSAPP } from '../data/seedCatalog';
 import type { PageView } from '../types/safa';
 import { SafaImage } from './SafaImage';
 
@@ -126,12 +126,12 @@ export function Footer({ onNavigate, onOpenPolicy }: FooterProps) {
               <li className="flex items-center gap-2.5">
                 <MessageCircle className="w-4 h-4 text-[#C5A15B] shrink-0" aria-hidden="true" />
                 <a
-                  href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20SAFA%2C%20I%20would%20like%20to%20inquire%20about%20your%20Travel%20Prayer%20Kits."
+                  href={`https://wa.me/${SAFA_WHATSAPP.waNumber}?text=Assalam-o-Alaikum%20SAFA%2C%20I%20would%20like%20to%20inquire%20about%20your%20Travel%20Prayer%20Kits.`}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:underline"
                 >
-                  WhatsApp: +92 300 1234567
+                  WhatsApp: {SAFA_WHATSAPP.display} ({SAFA_WHATSAPP.local})
                 </a>
               </li>
               <li className="flex items-center gap-2.5">

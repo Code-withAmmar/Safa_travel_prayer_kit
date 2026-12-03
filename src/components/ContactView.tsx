@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { CheckCircle2, Mail, MapPin, MessageCircle } from 'lucide-react';
+import { SAFA_WHATSAPP } from '../data/seedCatalog';
 
 interface ContactViewProps {
   onSubmitInquiry: (payload: {
@@ -69,12 +70,12 @@ export function ContactView({ onSubmitInquiry }: ContactViewProps) {
                 <div>
                   <p className="font-semibold text-[#173F35]">WhatsApp Support</p>
                   <a
-                    href="https://wa.me/923001234567"
+                    href={`https://wa.me/${SAFA_WHATSAPP.waNumber}`}
                     target="_blank"
                     rel="noreferrer"
                     className="text-[#5A5D5A] hover:underline"
                   >
-                    +92 300 1234567 (Mon–Sat, 10 AM – 8 PM PKT)
+                    {SAFA_WHATSAPP.display} / {SAFA_WHATSAPP.local} (Mon–Sat, 10 AM – 8 PM PKT)
                   </a>
                 </div>
               </div>
